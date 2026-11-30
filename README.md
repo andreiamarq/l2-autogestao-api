@@ -14,10 +14,10 @@ A API implementa as funcionalidades de maior prioridade do projeto: cadastro de 
 
 | Integrante | CRUD sob responsabilidade | Arquivos |
 | --- | --- | --- |
-| Adriel Carvalho | Clientes (`/clientes`) | `src/controllers/cliente.controller.js`, `src/routes/cliente.routes.js` |
-| Alan Aldo | Veículos (`/veiculos`) | `src/controllers/veiculo.controller.js`, `src/routes/veiculo.routes.js` |
-| Andreia Alves | Produtos (`/produtos`) | `src/controllers/produto.controller.js`, `src/routes/produto.routes.js` |
-| Ester Moraes | Serviços (`/servicos`) | `src/controllers/servico.controller.js`, `src/routes/servico.routes.js` |
+| Adriel Carvalho Leite | Clientes (`/clientes`) | `src/controllers/cliente.controller.js`, `src/routes/cliente.routes.js` |
+| Alan Aldo do Vale | Veículos (`/veiculos`) | `src/controllers/veiculo.controller.js`, `src/routes/veiculo.routes.js` |
+| Andreia Alves Marques | Produtos (`/produtos`) | `src/controllers/produto.controller.js`, `src/routes/produto.routes.js` |
+| Ester Moraes de Siqueira | Serviços (`/servicos`) | `src/controllers/servico.controller.js`, `src/routes/servico.routes.js` |
 
 O cadastro de usuários e o login (`/auth/*`) são a base comum de autenticação e **não** contam como um dos CRUDs dos alunos.
 
@@ -45,7 +45,7 @@ docs/              coleção de testes (Postman)
 
 ```bash
 # 1. Clonar o repositório
-git clone <URL-DO-REPOSITORIO>
+git clone https://github.com/andreiamarq/l2-autogestao-api.git
 cd l2-autogestao-api
 
 # 2. Instalar as dependências
